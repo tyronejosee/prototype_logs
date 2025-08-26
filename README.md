@@ -18,9 +18,9 @@ This prototype demonstrates a typical ELK stack deployment:
 
 ```mermaid
 flowchart LR
-    A[Sample App (FastAPI)\nPort 8000\n(HTTP API)] --> B[Logstash\n(Log Processing)\nPort 5044/5514\n(TCP/UDP Log Input)]
-    B --> C[Elasticsearch\n(Log Storage)\nPort 9200\n(REST API)]
-    D[Kibana\n(Visualization)\nPort 5601\n(Web Interface)] --> C
+  A["Sample App (FastAPI) Port 8000 · HTTP API"] --> B["Logstash (Log Processing) Ports 5044/5514 · TCP/UDP"]
+  B --> C["Elasticsearch (Log Storage) Port 9200 · REST API"]
+  D["Kibana (Visualization) Port 5601 · Web UI"] --> C
 ```
 
 ## 🔄 Service Communication
